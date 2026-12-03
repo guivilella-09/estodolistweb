@@ -33,11 +33,11 @@ Os prints do sistema podem ser adicionados nesta seção.
 
 | Login                                   | Lista de tarefas                           |
 | --------------------------------------- | ------------------------------------------ |
-| ![Tela de login](docs/prints/login.png) | ![Lista de tarefas](docs/prints/lista.png) |
+| ![Tela de login](prints/login.png) | ![Lista de tarefas](prints/lista_tarefas.png) |
 
 | Nova tarefa                                | Tarefa concluída                             |
 | ------------------------------------------ | --------------------------------------------- |
-| ![Formulário](docs/prints/formulario.png) | ![Tarefa concluída](docs/prints/reabrir.png) |
+| ![Formulário](prints/formulario.png) | ![Tarefa concluída](prints/tarefa_concluida.png) |
 
 ## Tecnologias usadas
 
@@ -64,8 +64,8 @@ Os prints do sistema podem ser adicionados nesta seção.
 **1. Baixe o projeto**
 
 ```bash
-git clone https://github.com/guivilella-09/NOME-DO-REPOSITORIO.git
-cd NOME-DO-REPOSITORIO
+git clone https://github.com/guivilella-09/estodolistweb.git
+cd estodolistweb
 ```
 
 **2. Instale as bibliotecas**
