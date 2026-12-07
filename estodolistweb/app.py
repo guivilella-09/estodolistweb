@@ -6,7 +6,6 @@ from flask import Flask, render_template, request, session, redirect, flash
 from database import (consultar_tarefas, inserir_tarefa, buscar_tarefa, concluir_tarefa, apagar_tarefa, alterar_tarefa,reabrir_tarefa)
 
 load_dotenv() 
-
 app = Flask(__name__, static_folder="public", static_url_path="")
 
 app.secret_key = os.environ["SECRET_KEY"]
