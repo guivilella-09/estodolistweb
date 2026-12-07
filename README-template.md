@@ -1,215 +1,190 @@
-<!--
-=====================================================================
-TEMPLATE DE README.md - EsToDoList (Projetos de Software I)
-
-COMO USAR:
-1. Salve este arquivo como README.md, na pasta principal do projeto
-   (ao lado do app.py).
-2. Troque tudo que estiver entre \[colchetes] pelas suas informações.
-
-e depois APAGUE todos eles, inclusive este bloco.
-4. Salve, faça o commit e o push. O GitHub mostra o README
-automaticamente na página do repositório.
-
-DICA: o README é o cartão de visitas do seu projeto. Quem abrir o
-repositório (um recrutador, um colega, você daqui a um ano) precisa
-entender o que é, como rodar e o que foi feito, sem perguntar nada.
-===
-
-\-->
-
 # EsToDoList
 
-> \[Uma frase sobre o projeto. Exemplo: Sistema web para organizar tarefas com categoria, prazo e prioridade.]
+Sistema web desenvolvido para organizar tarefas pessoais e escolares, permitindo cadastrar, editar, excluir, concluir e acompanhar atividades por categoria, prazo e prioridade.
 
-<!-- Depois de tirar os prints (veja a seção "Telas"), você pode colocar o print da lista aqui, logo abaixo do título. -->
-
-**Autor(a):** \[Seu nome completo]
-**Turma:** \[Ex.: Técnico em Desenvolvimento de Sistemas, 2026/2]
-**Unidades curriculares:** Projetos de Software I - Programação Back-end - Banco de Dados
+**Autor:** Guilherme Vilella
+**Turma:** Técnico em Desenvolvimento de Sistemas / 2º B
+**Unidades curriculares:** Projetos de Software I – Programação Back-end – Banco de Dados
 **Professores:** João Paulo Lepinsk de Macedo | Rafael Ribas de Lima
 **Escola:** SENAI/SESI Itapeva
 
-\---
+---
 
 ## Sobre o projeto
 
-<!-- Escreva 3 a 5 linhas com as suas palavras: qual problema o sistema resolve, quem usa e o que dá para fazer nele. Não copie do enunciado. -->
-
-\[Escreva aqui.]
+O EsToDoList é um sistema desenvolvido para facilitar a organização e o gerenciamento de tarefas do dia a dia. Ele permite que o usuário cadastre atividades, defina categorias, prazos e níveis de prioridade. Também é possível editar, excluir e acompanhar o andamento das tarefas, alterando seu status conforme elas são realizadas. O objetivo é tornar a organização das atividades mais simples e prática.
 
 ## Funcionalidades
 
-<!-- Marque com \[x] o que o SEU sistema faz hoje. Deixe \[ ] no que ainda não faz. Seja honesto(a): é isso que mostra a evolução do projeto. -->
-
-* \[x] Entrar no sistema com login e sair (logout)
-* \[x] Proteger as páginas: sem login, o sistema manda para a tela de entrada
-* \[x] Cadastrar tarefa, com nome, descrição, categoria, prazo e prioridade
-* \[x] Listar as tarefas, com a prioridade e o status de cada uma
-* \[x] Validar o formulário (campos obrigatórios e prazo válido)
-* \[x] Concluir tarefa
-* \[x] Editar tarefa
-* \[x] Excluir tarefa, com tela de confirmação
-* \[x] Reabrir tarefa concluída (desafio da Aula 19)
-* \[ ] Publicar o sistema na internet (deploy), previsto para a próxima aula
-* \[ ] \[Outra funcionalidade que você criou, se houver]
+- [X] Entrar no sistema com login e sair (logout).
+- [X] Proteger as páginas, impedindo o acesso sem autenticação.
+- [X] Cadastrar tarefas com nome, descrição, categoria, prazo e prioridade.
+- [X] Listar as tarefas com suas informações e respectivos status.
+- [X] Validar os campos do formulário e verificar se o prazo é válido.
+- [X] Concluir tarefas.
+- [X] Editar tarefas cadastradas.
+- [X] Excluir tarefas com tela de confirmação.
+- [X] Reabrir tarefas concluídas.
+- [ ] Publicar o sistema na internet (deploy).
 
 ## Telas
 
-<!--
-Tire prints do sistema funcionando (tecla Windows + Shift + S) e salve na
-pasta docs/prints do projeto. Troque os nomes abaixo pelos nomes dos seus
-arquivos. Se a imagem não aparecer no GitHub, confira se o nome do arquivo
-está igualzinho (maiúsculas e minúsculas contam) e se você fez o push da pasta.
-Tire pelo menos: a tela de login, a lista de tarefas e o formulário.
+Os prints do sistema podem ser adicionados nesta seção.
 
-|Login|Lista de tarefas|
-|-|-|
-|!\[Tela de login](docs/prints/login.png)|!\[Lista de tarefas](docs/prints/lista.png)|
+| Login                                   | Lista de tarefas                           |
+| --------------------------------------- | ------------------------------------------ |
+| ![Tela de login](prints/login.png) | ![Lista de tarefas](prints/lista_tarefas.png) |
 
-|Nova tarefa|Tarefa concluída e botão Reabrir|
-|-|-|
-|!\[Formulário de nova tarefa](docs/prints/formulario.png)|!\[Tarefa concluída com o botão Reabrir](docs/prints/reabrir.png)|
+| Nova tarefa                                | Tarefa concluída                             |
+| ------------------------------------------ | --------------------------------------------- |
+| ![Formulário](prints/formulario.png) | ![Tarefa concluída](prints/tarefa_concluida.png) |
 
 ## Tecnologias usadas
 
-|Parte|Tecnologia|
-|-|-|
-|Linguagem|Python 3|
-|Framework web|Flask|
-|Páginas (templates)|HTML com Jinja|
-|Estilo|Tailwind CSS (pela CDN) e um `style.css`|
-|Banco de dados|MySQL|
-|Conexão com o banco|mysql-connector-python|
-|Controle de versão|Git e GitHub|
+| Parte                | Tecnologia             |
+| -------------------- | ---------------------- |
+| Linguagem            | Python 3               |
+| Framework web        | Flask                  |
+| Páginas             | HTML e Jinja           |
+| Estilização        | Tailwind CSS e CSS     |
+| Banco de dados       | MySQL                  |
+| Conexão com o banco | mysql-connector-python |
+| Controle de versão  | Git e GitHub           |
 
 ## Como rodar no seu computador
 
-### O que você precisa ter instalado
+### Requisitos
 
-* Python 3 (confira com `python --version`)
-* MySQL Server e MySQL Workbench
-* Git
+- Python 3 instalado.
+- MySQL Server e MySQL Workbench.
+- Git instalado.
 
 ### Passo a passo
 
 **1. Baixe o projeto**
 
-```
-git clone https://github.com/\[SEU-USUARIO]/\[NOME-DO-REPOSITORIO].git
-cd \[NOME-DO-REPOSITORIO]
+```bash
+git clone https://github.com/guivilella-09/estodolistweb.git
+cd estodolistweb
 ```
 
 **2. Instale as bibliotecas**
 
-```
+```bash
 pip install flask mysql-connector-python
 ```
 
 **3. Crie o banco de dados**
 
-Abra o arquivo `scriptbd.sql` no MySQL Workbench e clique no raio para executar.
+Abra o arquivo `scriptbd.sql` no MySQL Workbench e execute o script clicando no botão de raio.
 
-> \*\*Atenção:\*\* esse script apaga o banco `estodolist` e todas as tarefas cadastradas toda vez que é executado.
+> Atenção: o script pode apagar o banco `estodolist` e as tarefas cadastradas antes de recriá-lo. Confira o conteúdo antes de executar.
 
-**4. Confira a conexão com o banco**
+**4. Configure a conexão**
 
-No arquivo `database.py`, na função `conectar`, confira se `host`, `user`, `password` e `database` são os do **seu** MySQL.
+No arquivo `database.py`, dentro da função `conectar`, confira as informações de conexão com seu MySQL:
 
-**5. Ligue o sistema**
+- host
+- user
+- password
+- database
 
-```
+**5. Inicie o sistema**
+
+```bash
 python app.py
 ```
 
-**6. Abra no navegador**
+**6. Acesse pelo navegador**
 
-Acesse `http://localhost:5000`. O login de teste está definido no início do `app.py` (`ADMIN\_EMAIL` e `ADMIN\_SENHA`).
+Abra:
 
-<!-- Se o seu projeto tem algum passo a mais (outro arquivo SQL, outra biblioteca, outra porta), acrescente aqui. Teste os passos em uma pasta nova para ter certeza de que funcionam. -->
+```text
+http://localhost:5000
+```
+
+O e-mail e a senha de teste estão definidos no início do arquivo `app.py`, nas variáveis `ADMIN_EMAIL` e `ADMIN_SENHA`.
 
 ## Estrutura do projeto
 
-<!-- Confira se a árvore abaixo é a mesma da sua pasta. Se tiver arquivos a mais ou a menos, ajuste. -->
-
-```
+```text
 EsToDoList/
-├── app.py                 # Rotas do site (o "cérebro")
-├── database.py            # Funções que conversam com o banco (SQL)
-├── scriptbd.sql           # Cria o banco e a tabela
+├── app.py
+├── database.py
+├── scriptbd.sql
 ├── static/
-│   └── style.css          # Estilos próprios
+│   └── style.css
 ├── templates/
-│   ├── base.html          # Molde de todas as páginas
-│   ├── \_mensagens.html    # Mensagens (flash) de aviso
-│   ├── index.html         # Lista de tarefas
-│   ├── formulario.html    # Cadastrar e editar tarefa
-│   ├── confirmar\_exclusao.html
+│   ├── base.html
+│   ├── _mensagens.html
+│   ├── index.html
+│   ├── formulario.html
+│   ├── confirmar_exclusao.html
 │   └── login.html
 └── README.md
 ```
 
 ## Rotas do sistema
 
-|Rota|Método|O que faz|
-|-|-|-|
-|`/`|GET|Mostra a lista de tarefas|
-|`/login`|GET e POST|Mostra o formulário e confere e-mail e senha|
-|`/logout`|GET|Encerra o acesso e volta para o login|
-|`/adicionar`|GET e POST|Mostra o formulário e cadastra a tarefa|
-|`/editar/<id>`|GET e POST|Mostra o formulário preenchido e salva a alteração|
-|`/concluir/<id>`|POST|Muda o status da tarefa para Concluída|
-|`/reabrir/<id>`|POST|Volta a tarefa concluída para Pendente|
-|`/excluir/<id>`|GET e POST|Pede a confirmação e apaga a tarefa|
+| Rota               | Método    | O que faz                                  |
+| ------------------ | ---------- | ------------------------------------------ |
+| `/`              | GET        | Mostra a lista de tarefas.                 |
+| `/login`         | GET e POST | Exibe o formulário e verifica o login.    |
+| `/logout`        | GET        | Encerra a sessão do usuário.             |
+| `/adicionar`     | GET e POST | Exibe o formulário e cadastra uma tarefa. |
+| `/editar/<id>`   | GET e POST | Permite editar uma tarefa existente.       |
+| `/concluir/<id>` | POST       | Altera o status para Concluída.           |
+| `/reabrir/<id>`  | POST       | Altera o status para Pendente.             |
+| `/excluir/<id>`  | GET e POST | Solicita confirmação e exclui a tarefa.  |
 
 ## Banco de dados
 
-Tabela `tarefa`:
+O projeto utiliza o MySQL para armazenar as tarefas cadastradas.
 
-|Coluna|Tipo|Observação|
-|-|-|-|
-|`idTarefa`|INT|Chave primária, numerada sozinha pelo MySQL|
-|`nomeTarefa`|VARCHAR(30)|Obrigatório|
-|`descricao`|VARCHAR(100)|Opcional|
-|`categoria`|VARCHAR(30)|Obrigatório|
-|`dataPrazo`|DATE|Obrigatório|
-|`prioridade`|ENUM|`ALTA`, `MEDIA` ou `BAIXA`|
-|`status`|ENUM|`Pendente`, `Concluída` ou `Não realizada` (padrão: Pendente)|
+**Tabela: `tarefa`**
 
-## Desafio da Aula 19: reabrir tarefa
+| Coluna          | Tipo         | Descrição                                  |
+| --------------- | ------------ | -------------------------------------------- |
+| `idtarefa`    | INT          | Chave primária com numeração automática. |
+| `nome_tarefa` | VARCHAR(30)  | Nome da tarefa.                              |
+| `descricao`   | VARCHAR(100) | Descrição da atividade.                    |
+| `categoria`   | VARCHAR(30)  | Categoria da tarefa.                         |
+| `data_prazo`  | DATE         | Data limite para realização.               |
+| `prioridade`  | ENUM         | ALTA, MEDIA ou BAIXA.                        |
+| `status`      | ENUM         | Pendente, Concluída ou Não realizada.      |
 
-<!-- Explique com as SUAS palavras. Duas ou três frases em cada item bastam. Não precisa colar o código. -->
+## Desafio da Aula 19: Reabrir tarefa
 
-**O problema:** \[Por que o botão Reabrir é útil? O que acontecia antes dele?]
+**O problema:**
+
+Antes da implementação dessa funcionalidade, quando uma tarefa era concluída, não existia uma opção para voltar seu status para Pendente. Isso dificultava a correção de uma conclusão feita por engano ou a retomada de uma atividade.
 
 **Como resolvi:**
 
-* Em `database.py`: \[O que faz a função `reabrir\_tarefa` e qual comando SQL ela usa?]
-* Em `app.py`: \[O que a rota `/reabrir/<id>` confere antes de reabrir? Por que ela aceita só POST?]
-* Em `index.html`: \[Como o botão aparece só nas tarefas concluídas?]
+- **Em `database.py`:** Criei a função `reabrir_tarefa`, responsável por atualizar o status da tarefa no banco de dados utilizando o comando SQL `UPDATE`, alterando o status para Pendente.
+- **Em `app.py`:** Criei a rota `/reabrir/<id>`, que recebe o identificador da tarefa e solicita a alteração no banco de dados. Ela aceita apenas o método POST para evitar que uma simples abertura de link altere o status da tarefa.
+- **Em `index.html`:** Adicionei uma condição utilizando Jinja para mostrar o botão Reabrir somente quando a tarefa estiver com o status Concluída.
 
-**O que aprendi / maior dificuldade:** \[Escreva aqui.]
+**O que aprendi / maior dificuldade:**
+
+Com esse desafio, aprendi a integrar melhor o Python, o Flask, o HTML e o banco de dados MySQL. Minha maior dificuldade foi fazer com que a alteração do status acontecesse corretamente e que o botão aparecesse apenas nas tarefas concluídas.
 
 ## Limitações conhecidas
 
-<!-- Todo projeto real tem pontos a melhorar. Listar os seus mostra maturidade. Mantenha os dois primeiros e acrescente o que você notou. -->
-
-* A chave secreta da sessão, a senha do MySQL e o login de teste ainda estão escritos **dentro do código**. Isso é aceitável só no seu computador. Antes de publicar o sistema na internet, esses segredos vão para variáveis de ambiente (assunto da próxima aula).
-* Existe um único usuário de teste; não há cadastro de usuários.
-* \[Outra limitação que você percebeu.]
+- A chave secreta da sessão, a senha do MySQL e o login de teste ainda estão definidos diretamente no código. Antes da publicação, essas informações precisam ser configuradas por variáveis de ambiente.
+- Existe apenas um usuário de teste, sem opção de cadastrar novos usuários.
+- O sistema ainda não está publicado na internet.
 
 ## Próximos passos
 
-* \[ ] Publicar o sistema na internet (deploy)
-* \[ ] Mover os segredos do código para variáveis de ambiente
-* \[ ] \[Uma ideia sua: filtrar por categoria, ordenar por prazo, buscar por nome...]
+- [ ] Publicar o sistema na internet (deploy).
+- [ ] Mover as informações secretas para variáveis de ambiente.
+- [ ] Implementar filtros por categoria e prioridade.
+- [ ] Adicionar uma opção de pesquisa de tarefas pelo nome.
 
-## Autor(a)
+## Autor
 
-**\[Seu nome completo]**
+**Guilherme Vilella**
 
-* GitHub: [https://github.com/SEU-USUARIO](https://github.com/SEU-USUARIO)
-* E-mail: \[seu-email@exemplo.com]
-
-<!-- Projeto desenvolvido para fins de estudo na disciplina de Projetos de Software I. -->
-
+- GitHub: [github.com/guivilella-09](https://github.com/guivilella-09)
+- E-mail: guilherme.vilella.senai@gmail.com
