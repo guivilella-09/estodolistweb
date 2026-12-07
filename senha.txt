@@ -1,0 +1,1 @@
+postgresql://postgres.acurycbtcbknmrmmwfia:GuiV1L3lla2009@aws-0-us-east-2.pooler.supabase.com:6543/postgres
